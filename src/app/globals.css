@@ -85,6 +85,10 @@ h1, h2, h3 {
   font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
 }
 
+.material-symbols-outlined.fill-1 {
+  font-variation-settings: 'FILL' 1;
+}
+
 .accent-bar {
   width: 4px;
   background-color: #0b6c4b;
@@ -92,4 +96,25 @@ h1, h2, h3 {
 
 .no-scrollbar::-webkit-scrollbar {
   display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.asymmetric-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 2rem;
+}
+
+@media (max-width: 1024px) {
+  .asymmetric-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.ai-gradient-border {
+  background: linear-gradient(to right, #000e24, #0b6c4b);
+  padding: 1px;
 }
