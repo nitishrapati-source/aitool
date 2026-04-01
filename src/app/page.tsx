@@ -53,8 +53,8 @@ export default function Home() {
                 <span className="text-secondary font-label text-sm font-semibold">99.8% Legal Accuracy</span>
               </div>
               <div className="flex items-center space-x-2 bg-tertiary-fixed/20 px-4 py-2 rounded-full border border-tertiary-fixed-dim/30">
-                <span className="material-symbols-outlined text-on-tertiary-fixed-variant text-lg fill-1">shield</span>
-                <span className="text-on-tertiary-fixed-variant font-label text-sm font-semibold">Institutional Grade Data</span>
+                <span className="material-symbols-outlined text-white text-lg fill-1">shield</span>
+                <span className="text-white font-label text-sm font-semibold">Institutional Grade Data</span>
               </div>
             </div>
           </section>
